@@ -3,83 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#f2f0e9">
   <meta name="description" content="Support MIRROR's open-source development with a voluntary cryptocurrency contribution.">
   <title>Support MIRROR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="donate.css">
 </head>
 <body>
-  <main class="page-shell">
-    <header class="hero">
-      <a class="wordmark" href="https://github.com/rezg1o/mirror-bot" aria-label="MIRROR repository home">
-        <span class="mark" aria-hidden="true">◉</span>
-        <span>MIRROR</span>
+  <div class="site-frame">
+    <header class="topbar">
+      <a class="brand" href="https://github.com/rezg1o/mirror-bot" aria-label="MIRROR project home">
+        <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
+        <span class="brand-name">MIRROR</span>
       </a>
-      <span class="eyebrow">OPEN-SOURCE PROJECT</span>
-      <h1>Support the <span>MIRROR</span> journey.</h1>
-      <p class="intro">Help sustain the development of a project built around curiosity, questions, and shared perspectives.</p>
-      <div class="hero-line" aria-hidden="true"><span></span></div>
-      <p class="hero-note">Voluntary cryptocurrency contributions</p>
+      <span class="topbar-note">INDEPENDENT OPEN-SOURCE PROJECT</span>
     </header>
 
-    <section class="wallet-section" aria-labelledby="wallet-heading">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">CHOOSE YOUR ASSET</p>
-          <h2 id="wallet-heading">Crypto contribution addresses</h2>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span>01</span> PROJECT SUPPORT</p>
+          <h1 id="page-title">Good ideas<br>deserve to <em>reflect.</em></h1>
+          <p class="intro-text">MIRROR is being built around curiosity, human perspectives, and the conversations that connect us. A voluntary contribution helps support its continued development.</p>
+          <a class="text-link" href="#wallets">View contribution addresses <span aria-hidden="true">↓</span></a>
         </div>
-        <span class="secure-mark" aria-hidden="true">◇</span>
-      </div>
 
-      <div class="wallet-grid">
-        <article class="wallet-card bitcoin">
-          <div class="coin-top">
-            <span class="coin-symbol" aria-hidden="true">₿</span>
-            <span class="coin-label">BITCOIN</span>
+        <div class="intro-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="mirror-core"></div>
+          <span class="art-word art-top">A DIFFERENT</span>
+          <span class="art-word art-bottom">POINT OF VIEW</span>
+          <span class="art-index">M / 001</span>
+        </div>
+      </section>
+
+      <section class="wallet-section" id="wallets" aria-labelledby="wallet-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span>02</span> DIGITAL CURRENCY</p>
+            <h2 id="wallet-heading">Choose your network.</h2>
           </div>
-          <h3>Bitcoin <span>(BTC)</span></h3>
-          <p class="network"><span class="status-dot"></span> Bitcoin Mainnet · Native SegWit</p>
-          <div class="address-label">WALLET ADDRESS</div>
-          <code class="address">bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
-        </article>
+          <p class="section-aside">Three assets.<br>Direct contributions.</p>
+        </div>
 
-        <article class="wallet-card ethereum">
-          <div class="coin-top">
-            <span class="coin-symbol" aria-hidden="true">Ξ</span>
-            <span class="coin-label">ETHEREUM</span>
-          </div>
-          <h3>Ethereum <span>(ETH)</span></h3>
-          <p class="network"><span class="status-dot"></span> Ethereum Mainnet</p>
-          <div class="address-label">WALLET ADDRESS</div>
-          <code class="address">0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4</code>
-        </article>
+        <div class="wallet-list">
+          <article class="wallet-row" data-wallet="btc">
+            <div class="wallet-number">01</div>
+            <div class="asset-name">
+              <h3>Bitcoin</h3>
+              <span>BTC</span>
+            </div>
+            <div class="asset-network">
+              <span class="field-label">NETWORK</span>
+              <p>Bitcoin Mainnet <span class="separator">/</span> Native SegWit</p>
+            </div>
+            <div class="asset-address">
+              <span class="field-label">WALLET ADDRESS</span>
+              <code id="address-btc">bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
+            </div>
+            <button class="copy-button" type="button" data-copy="address-btc">
+              <span class="copy-label">Copy address</span><span class="copy-icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
 
-        <article class="wallet-card solana">
-          <div class="coin-top">
-            <span class="coin-symbol" aria-hidden="true">◎</span>
-            <span class="coin-label">SOLANA</span>
-          </div>
-          <h3>Solana <span>(SOL)</span></h3>
-          <p class="network"><span class="status-dot"></span> Solana Mainnet</p>
-          <div class="address-label">WALLET ADDRESS</div>
-          <code class="address">35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2</code>
-        </article>
-      </div>
-    </section>
+          <article class="wallet-row" data-wallet="eth">
+            <div class="wallet-number">02</div>
+            <div class="asset-name">
+              <h3>Ethereum</h3>
+              <span>ETH</span>
+            </div>
+            <div class="asset-network">
+              <span class="field-label">NETWORK</span>
+              <p>Ethereum Mainnet</p>
+            </div>
+            <div class="asset-address">
+              <span class="field-label">WALLET ADDRESS</span>
+              <code id="address-eth">0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4</code>
+            </div>
+            <button class="copy-button" type="button" data-copy="address-eth">
+              <span class="copy-label">Copy address</span><span class="copy-icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
 
-    <aside class="notice" aria-labelledby="notice-heading">
-      <div class="notice-icon" aria-hidden="true">!</div>
-      <div>
-        <h2 id="notice-heading">Before sending</h2>
-        <p>Make sure the asset and network exactly match the details shown on the selected card. Sending through a different network or to an incorrect address may result in permanent loss. Cryptocurrency transfers are generally irreversible, so carefully verify every detail in your wallet before confirming.</p>
-      </div>
-    </aside>
+          <article class="wallet-row" data-wallet="sol">
+            <div class="wallet-number">03</div>
+            <div class="asset-name">
+              <h3>Solana</h3>
+              <span>SOL</span>
+            </div>
+            <div class="asset-network">
+              <span class="field-label">NETWORK</span>
+              <p>Solana Mainnet</p>
+            </div>
+            <div class="asset-address">
+              <span class="field-label">WALLET ADDRESS</span>
+              <code id="address-sol">35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2</code>
+            </div>
+            <button class="copy-button" type="button" data-copy="address-sol">
+              <span class="copy-label">Copy address</span><span class="copy-icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="caution" aria-labelledby="caution-title">
+        <span class="caution-mark" aria-hidden="true">!</span>
+        <div>
+          <h2 id="caution-title">Please verify before sending.</h2>
+          <p>Use only the exact asset and network shown above. Transfers sent to an incorrect address or through a different network may be permanently lost. Cryptocurrency transactions are generally irreversible; check every character before confirming.</p>
+        </div>
+      </section>
+    </main>
 
     <footer class="footer">
-      <p class="thanks">Thank you for supporting independent, open-source development. <span aria-hidden="true">✦</span></p>
-      <a href="https://github.com/rezg1o/mirror-bot">Back to MIRROR on GitHub <span aria-hidden="true">↗</span></a>
-      <p class="footer-note">Contributions are voluntary. No goods, services, ownership, financial returns, or special benefits are provided in exchange.</p>
+      <div class="footer-brand">MIRROR<span>©</span></div>
+      <p>Thank you for helping this idea move forward.</p>
+      <a href="https://github.com/rezg1o/mirror-bot">RETURN TO THE PROJECT <span aria-hidden="true">↗</span></a>
     </footer>
-  </main>
+  </div>
+
+  <div class="copy-feedback" role="status" aria-live="polite"></div>
+  <script>
+    const feedback = document.querySelector(".copy-feedback");
+
+    document.querySelectorAll("[data-copy]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const address = document.getElementById(button.dataset.copy)?.textContent?.trim();
+        if (!address) return;
+
+        try {
+          await navigator.clipboard.writeText(address);
+          const label = button.querySelector(".copy-label");
+          const original = label.textContent;
+          label.textContent = "Copied";
+          feedback.textContent = "Wallet address copied";
+          button.classList.add("is-copied");
+          window.setTimeout(() => {
+            label.textContent = original;
+            button.classList.remove("is-copied");
+          }, 1600);
+        } catch {
+          feedback.textContent = "Copy unavailable — select the address to copy it.";
+        }
+
+        window.setTimeout(() => { feedback.textContent = ""; }, 2400);
+      });
+    });
+  </script>
 </body>
 </html>
