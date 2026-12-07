@@ -3,284 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070c10">
-  <meta name="description" content="Support MIRROR and help bring more perspectives together.">
-  <title>Support MIRROR — Every perspective leaves a reflection</title>
+  <meta name="theme-color" content="#101512">
+  <meta name="description" content="Support the MIRROR project with a voluntary cryptocurrency contribution.">
+  <title>Support MIRROR</title>
   <link rel="stylesheet" href="./donate.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="wordmark" href="https://github.com/rezg1o/mirror-bot" aria-label="MIRROR project home">
-        <svg class="wordmark-symbol" viewBox="0 0 40 40" aria-hidden="true">
-          <path d="M19.7 5.8C12 5.8 6 11.9 6 19.7s6 14.5 13.7 14.5V5.8Z" fill="none" stroke="currentColor" stroke-width="1.25"/>
-          <path d="M20.3 5.8C28 5.8 34 11.9 34 19.7s-6 14.5-13.7 14.5V5.8Z" fill="none" stroke="currentColor" stroke-width="1.25"/>
-          <path d="M19.8 9.4v21.2M20.2 9.4v21.2" stroke="#8bd8d2" stroke-width="1.1"/>
-        </svg>
-        <span>MIRROR</span>
-      </a>
-      <div class="header-context">
-        <span class="header-dot" aria-hidden="true"></span>
-        <span>INDEPENDENT OPEN-SOURCE PROJECT</span>
-      </div>
+  <main class="container">
+    <header class="header">
+      <a class="brand" href="https://github.com/rezg1o/mirror-bot">MIRROR</a>
+      <a class="back-link" href="https://github.com/rezg1o/mirror-bot">View project ↗</a>
     </header>
 
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-rule"></span> SUPPORT THE PROJECT</p>
-          <h1 id="hero-title">Every perspective<br>leaves a <span>reflection.</span></h1>
-          <p class="hero-lead">Help MIRROR bring more perspectives together.</p>
-          <p class="hero-description">We're building a space for curiosity, questions, and the different ways people see the world. Your support helps us keep moving forward.</p>
-          <a class="hero-link" href="#contribute">
-            <span>Explore contribution options</span>
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4.5 10.5 10 16l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
+    <section class="intro">
+      <p class="eyebrow">SUPPORT THE PROJECT</p>
+      <h1>Hey, thanks for stopping by!</h1>
+      <p class="intro-message">If you enjoy what we're building with MIRROR and feel like supporting it, we'd really appreciate it. There's absolutely no pressure — your interest alone already means a lot.</p>
+    </section>
 
-        <div class="mirror-stage" data-mirror-stage role="img" aria-label="Abstract liquid chrome mirror sculpture with soft cyan reflections">
-          <img class="mirror-art" src="./assets/mirror-surface.svg" alt="">
-          <div class="mirror-reflection" aria-hidden="true"></div>
-          <div class="mirror-glint" aria-hidden="true"></div>
-          <span class="stage-caption">M / 001 &nbsp; REFLECTION STUDY</span>
-          <span class="stage-coordinate">MOVE TO REFLECT</span>
-        </div>
-      </section>
+    <section class="wallets" aria-labelledby="wallets-title">
+      <div class="section-heading">
+        <h2 id="wallets-title">Crypto wallets</h2>
+        <p>Choose a currency and use the matching network.</p>
+      </div>
 
-      <section class="contribution-section" id="contribute" aria-labelledby="contribution-title">
-        <div class="section-intro">
-          <p class="eyebrow"><span class="eyebrow-rule"></span> MAKE A CONTRIBUTION</p>
-          <h2 id="contribution-title">A little help<br>keeps us moving.</h2>
-          <p>Choose a currency to view its wallet address. Please make sure the asset and network match before sending.</p>
-          <div class="section-index"><span>01</span><span class="index-line"></span><span>03</span></div>
-        </div>
-
-        <div class="wallet-panel">
-          <div class="wallet-panel-top">
-            <span class="panel-kicker">SELECT YOUR ASSET</span>
-            <span class="panel-status"><span></span> DIRECT CONTRIBUTION</span>
+      <article class="wallet">
+        <div class="wallet-heading">
+          <div>
+            <h3>Bitcoin <span>BTC</span></h3>
+            <p class="network">Network <strong>Bitcoin Mainnet · Native SegWit</strong></p>
           </div>
-
-          <div class="asset-tabs" role="group" aria-label="Choose a cryptocurrency">
-            <button class="asset-tab is-active" type="button" data-asset="btc" aria-pressed="true">
-              <span class="asset-tab-code">₿</span>
-              <span class="asset-tab-name">Bitcoin</span>
-              <span class="asset-tab-ticker">BTC</span>
-            </button>
-            <button class="asset-tab" type="button" data-asset="eth" aria-pressed="false">
-              <span class="asset-tab-code eth-mark">◆</span>
-              <span class="asset-tab-name">Ethereum</span>
-              <span class="asset-tab-ticker">ETH</span>
-            </button>
-            <button class="asset-tab" type="button" data-asset="sol" aria-pressed="false">
-              <span class="asset-tab-code sol-mark">≋</span>
-              <span class="asset-tab-name">Solana</span>
-              <span class="asset-tab-ticker">SOL</span>
-            </button>
-          </div>
-
-          <div class="wallet-details" aria-live="polite">
-            <div class="wallet-asset-heading">
-              <div class="asset-monogram" id="asset-monogram" aria-hidden="true">₿</div>
-              <div class="asset-title-group">
-                <h3 id="asset-name">Bitcoin</h3>
-                <span id="asset-symbol">BTC</span>
-              </div>
-              <span class="selected-label">SELECTED</span>
-            </div>
-
-            <div class="network-detail">
-              <span class="field-label">NETWORK</span>
-              <strong id="network-name">Bitcoin Mainnet</strong>
-              <span id="network-detail">Native SegWit</span>
-            </div>
-
-            <div class="address-detail">
-              <div class="address-heading">
-                <span class="field-label">WALLET ADDRESS</span>
-                <span class="address-note">CHECK BEFORE SENDING</span>
-              </div>
-              <div class="address-field">
-                <code id="wallet-address">bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
-              </div>
-              <button class="copy-button" type="button" id="copy-address">
-                <span class="copy-button-icon" aria-hidden="true">
-                  <svg viewBox="0 0 20 20"><rect x="6.5" y="6.5" width="9" height="10" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.35"/><path d="M4 13V4.8A1.8 1.8 0 0 1 5.8 3h7.1" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg>
-                </span>
-                <span id="copy-label">Copy wallet address</span>
-                <span class="copy-arrow" aria-hidden="true">↗</span>
-              </button>
-              <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-            </div>
-          </div>
-
-          <div class="wallet-warning">
-            <span class="warning-mark" aria-hidden="true">!</span>
-            <p>Only send using the exact network shown above. Transfers to the wrong address or network may be permanently lost.</p>
-          </div>
+          <span class="currency-symbol bitcoin">₿</span>
         </div>
-      </section>
+        <div class="address-row">
+          <code>bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
+          <button type="button" class="copy-button" data-copy="bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz">Copy</button>
+        </div>
+        <p class="copy-status" aria-live="polite"></p>
+      </article>
 
-      <section class="thank-you" aria-label="A thank you from MIRROR">
-        <span class="thank-you-kicker">A NOTE FROM MIRROR</span>
-        <p>Hey, thanks for being here.<br><span>Your support means a lot to us.</span></p>
-        <div class="thank-you-reflection" aria-hidden="true"></div>
-      </section>
-    </main>
+      <article class="wallet">
+        <div class="wallet-heading">
+          <div>
+            <h3>Ethereum <span>ETH</span></h3>
+            <p class="network">Network <strong>Ethereum Mainnet</strong></p>
+          </div>
+          <span class="currency-symbol ethereum">◆</span>
+        </div>
+        <div class="address-row">
+          <code>0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4</code>
+          <button type="button" class="copy-button" data-copy="0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4">Copy</button>
+        </div>
+        <p class="copy-status" aria-live="polite"></p>
+      </article>
 
-    <footer class="site-footer">
-      <a class="footer-wordmark" href="https://github.com/rezg1o/mirror-bot">MIRROR</a>
-      <span class="footer-motto">SEE YOURSELF. DISCOVER OTHERS.</span>
-      <a class="footer-project-link" href="https://github.com/rezg1o/mirror-bot">VIEW THE PROJECT <span aria-hidden="true">↗</span></a>
+      <article class="wallet">
+        <div class="wallet-heading">
+          <div>
+            <h3>Solana <span>SOL</span></h3>
+            <p class="network">Network <strong>Solana Mainnet</strong></p>
+          </div>
+          <span class="currency-symbol solana">≋</span>
+        </div>
+        <div class="address-row">
+          <code>35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2</code>
+          <button type="button" class="copy-button" data-copy="35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2">Copy</button>
+        </div>
+        <p class="copy-status" aria-live="polite"></p>
+      </article>
+
+      <p class="notice"><strong>Quick reminder:</strong> Please double-check the wallet address and network before sending. Crypto transactions usually can't be reversed.</p>
+    </section>
+
+    <footer class="thank-you">
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>Thank you. Seriously.</h2>
+      <p>Every bit of support helps us keep working on MIRROR. Whether you contribute or simply follow along, we're glad you're here. 💚</p>
+      <span class="footer-brand">MIRROR · Different ≠ Wrong</span>
     </footer>
-  </div>
+  </main>
 
   <script>
-    (() => {
-      "use strict";
-
-      const assets = {
-        btc: {
-          name: "Bitcoin",
-          symbol: "BTC",
-          monogram: "₿",
-          network: "Bitcoin Mainnet",
-          detail: "Native SegWit",
-          address: "bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz"
-        },
-        eth: {
-          name: "Ethereum",
-          symbol: "ETH",
-          monogram: "◆",
-          network: "Ethereum Mainnet",
-          detail: "Ethereum network",
-          address: "0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4"
-        },
-        sol: {
-          name: "Solana",
-          symbol: "SOL",
-          monogram: "≋",
-          network: "Solana Mainnet",
-          detail: "Solana network",
-          address: "35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2"
-        }
-      };
-
-      const tabs = Array.from(document.querySelectorAll("[data-asset]"));
-      const name = document.getElementById("asset-name");
-      const symbol = document.getElementById("asset-symbol");
-      const monogram = document.getElementById("asset-monogram");
-      const network = document.getElementById("network-name");
-      const networkDetail = document.getElementById("network-detail");
-      const address = document.getElementById("wallet-address");
-      const copyButton = document.getElementById("copy-address");
-      const copyLabel = document.getElementById("copy-label");
-      const copyStatus = document.getElementById("copy-status");
-      let selectedAsset = "btc";
-      let statusTimer = 0;
-
-      function selectAsset(key) {
-        const asset = assets[key];
-        if (!asset) return;
-        selectedAsset = key;
-
-        tabs.forEach((tab) => {
-          const active = tab.dataset.asset === key;
-          tab.classList.toggle("is-active", active);
-          tab.setAttribute("aria-pressed", String(active));
-        });
-
-        name.textContent = asset.name;
-        symbol.textContent = asset.symbol;
-        monogram.textContent = asset.monogram;
-        network.textContent = asset.network;
-        networkDetail.textContent = asset.detail;
-        address.textContent = asset.address;
-        copyLabel.textContent = "Copy wallet address";
-        copyStatus.textContent = "";
-        copyButton.classList.remove("is-copied");
-      }
-
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => selectAsset(tab.dataset.asset));
-      });
-
-      async function copyAddress() {
-        const value = assets[selectedAsset].address;
+    document.querySelectorAll(".copy-button").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const address = button.dataset.copy;
+        const status = button.closest(".wallet").querySelector(".copy-status");
         try {
-          if (!navigator.clipboard || !window.isSecureContext) {
-            throw new Error("Clipboard API unavailable");
-          }
-          await navigator.clipboard.writeText(value);
-          copyLabel.textContent = "Address copied";
-          copyStatus.textContent = "Copied. Thanks for considering a contribution.";
-          copyButton.classList.add("is-copied");
+          await navigator.clipboard.writeText(address);
+          button.textContent = "Copied!";
+          status.textContent = "Address copied to clipboard.";
         } catch {
-          const selection = window.getSelection();
-          const range = document.createRange();
-          range.selectNodeContents(address);
-          selection.removeAllRanges();
-          selection.addRange(range);
-          copyStatus.textContent = "Select the highlighted address and copy it.";
-          copyLabel.textContent = "Address selected";
+          status.textContent = "Copy isn't available here. Please select the address and copy it.";
         }
-
-        window.clearTimeout(statusTimer);
-        statusTimer = window.setTimeout(() => {
-          copyLabel.textContent = "Copy wallet address";
-          copyButton.classList.remove("is-copied");
-        }, 2600);
-      }
-
-      copyButton.addEventListener("click", copyAddress);
-
-      const stage = document.querySelector("[data-mirror-stage]");
-      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const finePointer = window.matchMedia("(pointer: fine)").matches;
-
-      if (stage && finePointer && !reduceMotion) {
-        let targetX = 0.56;
-        let targetY = 0.44;
-        let currentX = targetX;
-        let currentY = targetY;
-        let frame = 0;
-
-        const renderReflection = () => {
-          currentX += (targetX - currentX) * 0.13;
-          currentY += (targetY - currentY) * 0.13;
-
-          const x = currentX * 100;
-          const y = currentY * 100;
-          stage.style.setProperty("--pointer-x", x.toFixed(2) + "%");
-          stage.style.setProperty("--pointer-y", y.toFixed(2) + "%");
-          stage.style.setProperty("--move-x", ((0.5 - currentX) * 13).toFixed(2) + "px");
-          stage.style.setProperty("--move-y", ((0.5 - currentY) * 10).toFixed(2) + "px");
-
-          if (Math.abs(targetX - currentX) > 0.001 || Math.abs(targetY - currentY) > 0.001) {
-            frame = window.requestAnimationFrame(renderReflection);
-          } else {
-            frame = 0;
-          }
-        };
-
-        const requestReflection = () => {
-          if (!frame) frame = window.requestAnimationFrame(renderReflection);
-        };
-
-        stage.addEventListener("pointermove", (event) => {
-          const bounds = stage.getBoundingClientRect();
-          targetX = Math.min(1, Math.max(0, (event.clientX - bounds.left) / bounds.width));
-          targetY = Math.min(1, Math.max(0, (event.clientY - bounds.top) / bounds.height));
-          requestReflection();
-        });
-
-        stage.addEventListener("pointerleave", () => {
-          targetX = 0.56;
-          targetY = 0.44;
-          requestReflection();
-        });
-      }
-    })();
+        window.setTimeout(() => { button.textContent = "Copy"; }, 1800);
+      });
+    });
   </script>
 </body>
 </html>
