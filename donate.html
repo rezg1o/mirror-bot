@@ -3,39 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101512">
-  <meta name="description" content="Support the MIRROR project with a voluntary cryptocurrency contribution.">
+  <meta name="theme-color" content="#f7f7f4">
+  <meta name="description" content="Support the MIRROR project with a voluntary contribution.">
   <title>Support MIRROR</title>
-  <link rel="stylesheet" href="./donate.css">
+  <link rel="stylesheet" href="./donate.css?v=2">
 </head>
 <body>
-  <main class="container">
-    <header class="header">
-      <a class="brand" href="https://github.com/rezg1o/mirror-bot">MIRROR</a>
-      <a class="back-link" href="https://github.com/rezg1o/mirror-bot">View project ↗</a>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="https://github.com/rezg1o/mirror-bot">MIRROR</a>
+      <a class="project-link" href="https://github.com/rezg1o/mirror-bot">View project</a>
     </header>
 
     <section class="intro">
-      <p class="eyebrow">SUPPORT THE PROJECT</p>
-      <h1>Hey, thanks for stopping by!</h1>
-      <p class="intro-message">If you enjoy what we're building with MIRROR and feel like supporting it, we'd really appreciate it. There's absolutely no pressure — your interest alone already means a lot.</p>
+      <h1>Hey, thanks for checking out MIRROR!</h1>
+      <p>If you'd like to support what we're building, you can find our crypto addresses below. No pressure at all — we're just happy you're here.</p>
     </section>
 
     <section class="wallets" aria-labelledby="wallets-title">
-      <div class="section-heading">
-        <h2 id="wallets-title">Crypto wallets</h2>
-        <p>Choose a currency and use the matching network.</p>
-      </div>
+      <h2 id="wallets-title">Crypto addresses</h2>
 
       <article class="wallet">
-        <div class="wallet-heading">
-          <div>
-            <h3>Bitcoin <span>BTC</span></h3>
-            <p class="network">Network <strong>Bitcoin Mainnet · Native SegWit</strong></p>
-          </div>
-          <span class="currency-symbol bitcoin">₿</span>
+        <div class="wallet-info">
+          <h3>Bitcoin <span>BTC</span></h3>
+          <p>Network: Bitcoin Mainnet · Native SegWit</p>
         </div>
-        <div class="address-row">
+        <div class="address-line">
           <code>bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
           <button type="button" class="copy-button" data-copy="bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz">Copy</button>
         </div>
@@ -43,14 +36,11 @@
       </article>
 
       <article class="wallet">
-        <div class="wallet-heading">
-          <div>
-            <h3>Ethereum <span>ETH</span></h3>
-            <p class="network">Network <strong>Ethereum Mainnet</strong></p>
-          </div>
-          <span class="currency-symbol ethereum">◆</span>
+        <div class="wallet-info">
+          <h3>Ethereum <span>ETH</span></h3>
+          <p>Network: Ethereum Mainnet</p>
         </div>
-        <div class="address-row">
+        <div class="address-line">
           <code>0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4</code>
           <button type="button" class="copy-button" data-copy="0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4">Copy</button>
         </div>
@@ -58,28 +48,23 @@
       </article>
 
       <article class="wallet">
-        <div class="wallet-heading">
-          <div>
-            <h3>Solana <span>SOL</span></h3>
-            <p class="network">Network <strong>Solana Mainnet</strong></p>
-          </div>
-          <span class="currency-symbol solana">≋</span>
+        <div class="wallet-info">
+          <h3>Solana <span>SOL</span></h3>
+          <p>Network: Solana Mainnet</p>
         </div>
-        <div class="address-row">
+        <div class="address-line">
           <code>35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2</code>
           <button type="button" class="copy-button" data-copy="35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2">Copy</button>
         </div>
         <p class="copy-status" aria-live="polite"></p>
       </article>
 
-      <p class="notice"><strong>Quick reminder:</strong> Please double-check the wallet address and network before sending. Crypto transactions usually can't be reversed.</p>
+      <p class="reminder">Please double-check the address and network before sending. Crypto transactions usually can't be reversed.</p>
     </section>
 
-    <footer class="thank-you">
-      <p class="eyebrow">ONE LAST THING</p>
-      <h2>Thank you. Seriously.</h2>
-      <p>Every bit of support helps us keep working on MIRROR. Whether you contribute or simply follow along, we're glad you're here. 💚</p>
-      <span class="footer-brand">MIRROR · Different ≠ Wrong</span>
+    <footer class="footer">
+      <h2>Thanks again. It genuinely means a lot.</h2>
+      <p>Your support helps us keep building MIRROR. And even if you're just following along, thank you for being part of it.</p>
     </footer>
   </main>
 
@@ -90,10 +75,10 @@
         const status = button.closest(".wallet").querySelector(".copy-status");
         try {
           await navigator.clipboard.writeText(address);
-          button.textContent = "Copied!";
-          status.textContent = "Address copied to clipboard.";
+          button.textContent = "Copied";
+          status.textContent = "Address copied.";
         } catch {
-          status.textContent = "Copy isn't available here. Please select the address and copy it.";
+          status.textContent = "Copy isn't available here. Please select the address and copy it manually.";
         }
         window.setTimeout(() => { button.textContent = "Copy"; }, 1800);
       });
