@@ -1,0 +1,313 @@
+:root {
+  color-scheme: dark;
+  --bg: #080d19;
+  --panel: #111a2b;
+  --panel-soft: #151f33;
+  --text: #f2f5fb;
+  --muted: #9ba9bf;
+  --line: rgba(175, 194, 224, .14);
+  --accent: #9d8cff;
+}
+
+* { box-sizing: border-box; }
+
+html { min-height: 100%; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 48px 20px;
+  background:
+    radial-gradient(ellipse at 50% -15%, rgba(112, 91, 226, .23), transparent 42%),
+    radial-gradient(ellipse at 100% 60%, rgba(38, 139, 164, .10), transparent 35%),
+    var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a { color: inherit; }
+
+.page-shell {
+  width: min(100%, 980px);
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 0 54px;
+  text-align: center;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: .88rem;
+  font-weight: 800;
+  letter-spacing: .22em;
+  text-decoration: none;
+}
+
+.mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(183, 165, 255, .45);
+  border-radius: 12px;
+  background: rgba(157, 140, 255, .13);
+  color: #c5b8ff;
+  font-size: 1.3rem;
+}
+
+.eyebrow {
+  margin: 28px 0 8px;
+  color: #aaa0f7;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+}
+
+h1 {
+  max-width: 760px;
+  margin: 12px auto;
+  font-size: clamp(2.25rem, 6vw, 4.35rem);
+  letter-spacing: -.055em;
+  line-height: 1.08;
+}
+
+h1 span {
+  background: linear-gradient(100deg, #b6a8ff, #7dd7d4);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.intro {
+  max-width: 610px;
+  margin: 20px auto 0;
+  color: var(--muted);
+  font-size: 1.04rem;
+}
+
+.hero-line {
+  width: 118px;
+  height: 1px;
+  margin: 32px auto 15px;
+  background: linear-gradient(90deg, transparent, #9989ff, #79d4d0, transparent);
+}
+
+.hero-note {
+  margin: 0;
+  color: #d3d9e7;
+  font-size: .85rem;
+  letter-spacing: .04em;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 0 0 20px;
+}
+
+.section-heading .eyebrow {
+  margin: 0 0 5px;
+}
+
+h2, h3, p { overflow-wrap: anywhere; }
+
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  letter-spacing: -.035em;
+}
+
+.secure-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: #a99dff;
+  font-size: 1.4rem;
+}
+
+.wallet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.wallet-card {
+  min-width: 0;
+  padding: 23px 21px 22px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(155deg, rgba(23, 34, 56, .98), rgba(13, 21, 36, .98));
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .18);
+}
+
+.coin-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.coin-symbol {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .04);
+  font-size: 1.55rem;
+}
+
+.coin-label, .address-label {
+  color: #8796ad;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.wallet-card h3 {
+  margin: 20px 0 4px;
+  font-size: 1.23rem;
+  letter-spacing: -.025em;
+}
+
+.wallet-card h3 span {
+  color: #9ba9bf;
+  font-size: .88rem;
+  font-weight: 600;
+}
+
+.network {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 43px;
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+.status-dot {
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #70d6b0;
+  box-shadow: 0 0 12px rgba(112, 214, 176, .55);
+}
+
+.address-label { margin-bottom: 8px; }
+
+.address {
+  display: block;
+  padding: 12px;
+  border: 1px solid rgba(162, 179, 210, .13);
+  border-radius: 11px;
+  background: rgba(5, 10, 20, .55);
+  color: #e5eafa;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .72rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.bitcoin .coin-symbol { color: #f6bd68; }
+.ethereum .coin-symbol { color: #a9b9ff; }
+.solana .coin-symbol { color: #83e0c7; }
+
+.notice {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0 0;
+  padding: 21px 23px;
+  border: 1px solid rgba(245, 190, 105, .22);
+  border-radius: 17px;
+  background: rgba(115, 78, 30, .12);
+}
+
+.notice-icon {
+  flex: 0 0 28px;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(245, 190, 105, .14);
+  color: #f4c779;
+  font-weight: 900;
+}
+
+.notice h2 {
+  margin: 0 0 5px;
+  color: #f5d59d;
+  font-size: .96rem;
+}
+
+.notice p {
+  margin: 0;
+  color: #c6c1b4;
+  font-size: .84rem;
+}
+
+.footer {
+  padding: 38px 10px 12px;
+  text-align: center;
+}
+
+.thanks {
+  margin: 0 0 12px;
+  color: #e1e5f0;
+  font-size: .95rem;
+}
+
+.thanks span { color: #b5a6ff; }
+
+.footer a {
+  color: #b8adff;
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer a:hover { color: #d7d0ff; }
+
+.footer-note {
+  max-width: 650px;
+  margin: 18px auto 0;
+  color: #718098;
+  font-size: .73rem;
+}
+
+@media (max-width: 780px) {
+  body { padding: 26px 16px; }
+  .wallet-grid { grid-template-columns: 1fr; }
+  .wallet-card { padding: 21px; }
+  .network { min-height: 0; }
+  .hero { padding-bottom: 40px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wallet-card { transition: transform .2s ease, border-color .2s ease; }
+  .wallet-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(165, 149, 255, .42);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
