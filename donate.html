@@ -3,32 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7f4">
-  <meta name="description" content="Support the MIRROR project with a voluntary contribution.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Support the MIRROR project.">
   <title>Support MIRROR</title>
-  <link rel="stylesheet" href="./donate.css?v=2">
+  <link rel="stylesheet" href="./donate.css?v=3">
 </head>
 <body>
   <main class="page">
-    <header class="topbar">
-      <a class="wordmark" href="https://github.com/rezg1o/mirror-bot">MIRROR</a>
-      <a class="project-link" href="https://github.com/rezg1o/mirror-bot">View project</a>
-    </header>
-
     <section class="intro">
-      <h1>Hey, thanks for checking out MIRROR!</h1>
-      <p>If you'd like to support what we're building, you can find our crypto addresses below. No pressure at all — we're just happy you're here.</p>
+      <h1>Hey! Thanks for stopping by.</h1>
+      <p>If you'd like to support MIRROR, you can use one of the wallet addresses below. No pressure at all — we're just glad you're here.</p>
     </section>
 
-    <section class="wallets" aria-labelledby="wallets-title">
-      <h2 id="wallets-title">Crypto addresses</h2>
-
+    <section class="wallets" aria-label="Wallet addresses">
       <article class="wallet">
-        <div class="wallet-info">
-          <h3>Bitcoin <span>BTC</span></h3>
-          <p>Network: Bitcoin Mainnet · Native SegWit</p>
+        <div class="currency">
+          <img src="./assets/crypto/bitcoin.svg" alt="Bitcoin logo" width="30" height="30">
+          <div>
+            <h2>Bitcoin <span>BTC</span></h2>
+            <p class="network">Bitcoin Mainnet · Native SegWit</p>
+          </div>
         </div>
-        <div class="address-line">
+        <div class="address-row">
           <code>bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz</code>
           <button type="button" class="copy-button" data-copy="bc1qa5q7gr95n0h4enewdauexjz8yz9jj8yy4ttyfz">Copy</button>
         </div>
@@ -36,11 +32,14 @@
       </article>
 
       <article class="wallet">
-        <div class="wallet-info">
-          <h3>Ethereum <span>ETH</span></h3>
-          <p>Network: Ethereum Mainnet</p>
+        <div class="currency">
+          <img src="./assets/crypto/ethereum.svg" alt="Ethereum logo" width="30" height="30">
+          <div>
+            <h2>Ethereum <span>ETH</span></h2>
+            <p class="network">Ethereum Mainnet</p>
+          </div>
         </div>
-        <div class="address-line">
+        <div class="address-row">
           <code>0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4</code>
           <button type="button" class="copy-button" data-copy="0x67B7C0150f1c5b0a3F6Eecb9E52AfAAdaa1F03A4">Copy</button>
         </div>
@@ -48,23 +47,26 @@
       </article>
 
       <article class="wallet">
-        <div class="wallet-info">
-          <h3>Solana <span>SOL</span></h3>
-          <p>Network: Solana Mainnet</p>
+        <div class="currency">
+          <img src="./assets/crypto/solana.svg" alt="Solana logo" width="30" height="30">
+          <div>
+            <h2>Solana <span>SOL</span></h2>
+            <p class="network">Solana Mainnet</p>
+          </div>
         </div>
-        <div class="address-line">
+        <div class="address-row">
           <code>35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2</code>
           <button type="button" class="copy-button" data-copy="35dvsamxJYxVthagtLkpjgbDbCTas6657ttAffhD9fV2">Copy</button>
         </div>
         <p class="copy-status" aria-live="polite"></p>
       </article>
-
-      <p class="reminder">Please double-check the address and network before sending. Crypto transactions usually can't be reversed.</p>
     </section>
 
-    <footer class="footer">
-      <h2>Thanks again. It genuinely means a lot.</h2>
-      <p>Your support helps us keep building MIRROR. And even if you're just following along, thank you for being part of it.</p>
+    <p class="warning"><strong>Important:</strong> Please double-check the wallet address and network before sending. Only send the matching asset on the network listed above. Transfers may not be reversible.</p>
+
+    <footer class="thanks">
+      <h2>Thank you, really.</h2>
+      <p>Your support means a lot and helps us keep building MIRROR. Thanks for being part of it.</p>
     </footer>
   </main>
 
@@ -78,7 +80,7 @@
           button.textContent = "Copied";
           status.textContent = "Address copied.";
         } catch {
-          status.textContent = "Copy isn't available here. Please select the address and copy it manually.";
+          status.textContent = "Copy isn't available here. Please select and copy the address.";
         }
         window.setTimeout(() => { button.textContent = "Copy"; }, 1800);
       });
